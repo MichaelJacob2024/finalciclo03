@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - FitZone</title>
+    <link rel="stylesheet" href="css/contacto.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-dumbbell"></i>
+                <h1>FitZone</h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+                    <li><a href="planes.html" class="nav-link">Planes</a></li>
+                    <li><a href="entrenadores.html" class="nav-link">Entrenadores</a></li>
+                    <li><a href="contacto.html" class="nav-link active">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-contact">
+        <div class="hero-image">
+            <!-- Espacio para imagen de hero contacto -->
+            <img src="images/contact-hero.jpg" alt="Contacta con FitZone" class="hero-bg">
+        </div>
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Contáctanos</h1>
+                    <p>Estamos aquí para ayudarte en tu journey fitness. ¡Ponte en contacto con nosotros!</p>
+                    <div class="quick-contact">
+                        <a href="tel:+51999888777" class="quick-btn">
+                            <i class="fas fa-phone"></i>
+                            Llamar Ahora
+                        </a>
+                        <a href="https://wa.me/51999888777" class="quick-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="contact-info-section">
+        <div class="container">
+            <h2 class="section-title">Información de Contacto</h2>
+            <div class="contact-info-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Ubicación</h3>
+                    <p>Av. Fitness 123, Miraflores<br>Lima, Perú 15074</p>
+                    <div class="contact-image">
+                        <!-- Espacio para imagen del gimnasio exterior -->
+                        <img src="img/exterior.jpg" alt="Exterior del Gimnasio FitZone">
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Teléfono</h3>
+                    <p><a href="tel:+51999888777">+51 999 888 777</a></p>
+                    <p><a href="tel:+5114567890">+51 1 456-7890</a></p>
+                    <div class="contact-image">
+                        <!-- Espacio para imagen de recepción -->
+                        <img src="img/recepcion.jpg" alt="Recepción FitZone">
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:info@fitzone.com">info@fitzone.com</a></p>
+                    <p><a href="mailto:ventas@fitzone.com">ventas@fitzone.com</a></p>
+                    <div class="contact-image">
+                        <!-- Espacio para imagen del equipo -->
+                        <img src="img/recepcion.jpg" alt="Equipo de Soporte FitZone">
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Horarios</h3>
+                    <table class="schedule-table">
+                        <tr>
+                            <td><strong>Lunes - Viernes:</strong></td>
+                            <td>5:00 AM - 11:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sábados:</strong></td>
+                            <td>6:00 AM - 10:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Domingos:</strong></td>
+                            <td>7:00 AM - 9:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Feriados:</strong></td>
+                            <td>8:00 AM - 8:00 PM</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-content">
+                    <h2>Envíanos un Mensaje</h2>
+                    <p>¿Tienes preguntas? ¿Necesitas más información? Completa el formulario y nos pondremos en contacto contigo.</p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Nombre *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                                <span class="error-message" id="firstNameError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Apellidos *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                                <span class="error-message" id="lastNameError"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="age">Edad</label>
+                            <select id="age" name="age">
+                                <option value="">Selecciona tu rango de edad</option>
+                                <option value="16-25">16-25 años</option>
+                                <option value="26-35">26-35 años</option>
+                                <option value="36-45">36-45 años</option>
+                                <option value="46-55">46-55 años</option>
+                                <option value="56+">56+ años</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="interest">¿Qué te interesa? *</label>
+                            <select id="interest" name="interest" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="membership">Membresía</option>
+                                <option value="personal-training">Entrenamiento Personal</option>
+                                <option value="group-classes">Clases Grupales</option>
+                                <option value="nutrition">Asesoría Nutricional</option>
+                                <option value="corporate">Planes Corporativos</option>
+                                <option value="other">Otro</option>
+                            </select>
+                            <span class="error-message" id="interestError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="experience">Nivel de Experiencia</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="experience" value="beginner">
+                                    <span class="radio-custom"></span>
+                                    Principiante
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="experience" value="intermediate">
+                                    <span class="radio-custom"></span>
+                                    Intermedio
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="experience" value="advanced">
+                                    <span class="radio-custom"></span>
+                                    Avanzado
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="goals">Objetivos (puedes seleccionar varios)</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="goals[]" value="weight-loss">
+                                    <span class="checkbox-custom"></span>
+                                    Pérdida de Peso
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="goals[]" value="muscle-gain">
+                                    <span class="checkbox-custom"></span>
+                                    Ganancia Muscular
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="goals[]" value="endurance">
+                                    <span class="checkbox-custom"></span>
+                                    Resistencia
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="goals[]" value="flexibility">
+                                    <span class="checkbox-custom"></span>
+                                    Flexibilidad
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="goals[]" value="general-fitness">
+                                    <span class="checkbox-custom"></span>
+                                    Fitness General
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensaje *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Cuéntanos más sobre lo que necesitas..." required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="checkbox-label privacy">
+                                <input type="checkbox" name="privacy" required>
+                                <span class="checkbox-custom"></span>
+                                Acepto la <a href="#" target="_blank">Política de Privacidad</a> y el tratamiento de mis datos personales *
+                            </label>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="newsletter">
+                                <span class="checkbox-custom"></span>
+                                Deseo recibir información sobre promociones y noticias de FitZone
+                            </label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+
+                <div class="form-image">
+                    <!-- Espacio para imagen del formulario -->
+                    <img src="images/contact-form.jpg" alt="Contáctanos para más información">
+                    <div class="contact-stats">
+                        <div class="stat">
+                            <span class="stat-number">24h</span>
+                            <span class="stat-label">Tiempo de Respuesta</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Satisfacción</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">¿Cómo Llegar?</h2>
+            <div class="map-container">
+                <div class="map-info">
+                    <div class="location-image">
+                        <!-- Espacio para imagen del mapa o ubicación -->
+                        <img src="images/location-map.jpg" alt="Ubicación FitZone en Miraflores">
+                    </div>
+                    <div class="directions">
+                        <h3>Direcciones</h3>
+                        <ul class="directions-list">
+                            <li>
+                                <i class="fas fa-car"></i>
+                                <strong>En Auto:</strong> Por Av. Larco hasta Av. Fitness, estacionamiento disponible
+                            </li>
+                            <li>
+                                <i class="fas fa-bus"></i>
+                                <strong>En Bus:</strong> Líneas 301, 302, paradero "Fitness Center"
+                            </li>
+                            <li>
+                                <i class="fas fa-subway"></i>
+                                <strong>En Metro:</strong> Línea 1, Estación Atocongo, 10 min caminando
+                            </li>
+                            <li>
+                                <i class="fas fa-walking"></i>
+                                <strong>Referencias:</strong> Frente al Mall Plaza, al lado del Banco de Crédito
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Interactive Map Placeholder -->
+                <div class="interactive-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.8745678901234!2d-77.0368707!3d-12.1191815!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDA3JzA5LjEiUyA3N8KwMDInMTIuNyJX!5e0!3m2!1ses!2spe!4v1234567890123"
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <div class="faq-grid">
+                <div class="faq-image">
+                    <!-- Espacio para imagen de preguntas frecuentes -->
+                    <img src="images/faq-support.jpg" alt="Soporte y ayuda FitZone">
+                </div>
+                <div class="faq-content">
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>¿Puedo visitar el gimnasio antes de inscribirme?</span>
+                                <i class="fas fa-plus"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>¡Por supuesto! Ofrecemos tours gratuitos de lunes a sábado. Solo necesitas agendar una cita o llegar durante nuestros horarios de atención. Nuestro equipo te mostrará todas las instalaciones.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>¿Ofrecen clases de prueba gratuitas?</span>
+                                <i class="fas fa-plus"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Sí, nuevos miembros pueden tomar hasta 2 clases grupales gratuitas durante su primera semana. Es una excelente manera de conocer nuestros instructores y encontrar las clases que más te gusten.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>¿Qué documentos necesito para inscribirme?</span>
+                                <i class="fas fa-plus"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Necesitas DNI vigente, una foto y completar el formulario de salud. Para menores de edad se requiere autorización de los padres. También recomendamos un certificado médico para actividad física.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>¿Tienen estacionamiento disponible?</span>
+                                <i class="fas fa-plus"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Contamos con estacionamiento gratuito para nuestros miembros con capacidad para 50 vehículos. Los miembros Premium tienen espacios reservados. También hay estacionamiento público en la zona.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>¿Cómo puedo congelar mi membresía?</span>
+                                <i class="fas fa-plus"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Puedes congelar tu membresía por razones médicas (con certificado) o viajes prolongados (mínimo 30 días). El proceso se realiza en recepción con 7 días de anticipación. Consulta términos y condiciones.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Audio Section -->
+    <section class="audio-testimonials">
+        <div class="container">
+            <h2 class="section-title">Testimonios en Audio</h2>
+            <div class="audio-grid">
+                <div class="audio-item">
+                    <div class="audio-image">
+                        <!-- Espacio para foto del testimonio -->
+                        <img src="img/tmujer1.jpg" alt="María González - Testimonio">
+                    </div>
+                    <div class="audio-content">
+                        <h3>María González</h3>
+                        <p>Miembro desde 2022 - Plan Premium</p>
+                        <audio controls>
+                            <source src="musica/tmujer1.mp3" type="audio/mpeg">
+                            <source src="audio/testimonio-maria.ogg" type="audio/ogg">
+                            Tu navegador no soporta audio HTML5.
+                        </audio>
+                        <p class="audio-description">"Mi experiencia en FitZone ha sido increíble. Los entrenadores son muy profesionales..."</p>
+                    </div>
+                </div>
+
+                <div class="audio-item">
+                    <div class="audio-image">
+                        <!-- Espacio para foto del testimonio -->
+                        <img src="img/thombre1.jpg" alt="Carlos Ruiz - Testimonio">
+                    </div>
+                    <div class="audio-content">
+                        <h3>Carlos Ruiz</h3>
+                        <p>Miembro desde 2021 - Plan Standard</p>
+                        <audio controls>
+                            <source src="musica/test1.mp3" type="audio/mpeg">
+                            <source src="audio/testimonio-carlos.ogg" type="audio/ogg">
+                            Tu navegador no soporta audio HTML5.
+                        </audio>
+                        <p class="audio-description">"He logrado todos mis objetivos gracias al excelente equipo de FitZone..."</p>
+                    </div>
+                </div>
+
+                <div class="audio-item">
+                    <div class="audio-image">
+                        <!-- Espacio para foto del testimonio -->
+                        <img src="img/tmujer2.jpg" alt="Ana Morales - Testimonio">
+                    </div>
+                    <div class="audio-content">
+                        <h3>Ana Morales</h3>
+                        <p>Miembro desde 2023 - Plan Básico</p>
+                        <audio controls>
+                            <source src="audio/testimonio-ana.mp3" type="audio/mpeg">
+                            <source src="audio/testimonio-ana.ogg" type="audio/ogg">
+                            Tu navegador no soporta audio HTML5.
+                        </audio>
+                        <p class="audio-description">"Como principiante, me sentí bienvenida desde el primer día..."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Success Modal -->
+    <div id="successModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>¡Mensaje Enviado!</h3>
+            <p>Gracias por contactarnos. Nos pondremos en contacto contigo dentro de las próximas 24 horas.</p>
+            <button onclick="closeSuccessModal()" class="modal-btn">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-dumbbell"></i> FitZone</h3>
+                    <p>Tu gimnasio de confianza para alcanzar tus metas fitness. Más que un gimnasio, somos tu familia fitness.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="planes.html">Planes</a></li>
+                        <li><a href="entrenadores.html">Entrenadores</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Av. Fitness 123, Lima, Perú</p>
+                        <p><i class="fas fa-phone"></i> +51 999 888 777</p>
+                        <p><i class="fas fa-envelope"></i> info@fitzone.com</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Horarios</h4>
+                    <div class="schedule">
+                        <p><strong>Lunes - Viernes:</strong> 5:00 AM - 11:00 PM</p>
+                        <p><strong>Sábados:</strong> 6:00 AM - 10:00 PM</p>
+                        <p><strong>Domingos:</strong> 7:00 AM - 9:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FitZone. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script/contacto.js"></script>
+</body>
+</html>

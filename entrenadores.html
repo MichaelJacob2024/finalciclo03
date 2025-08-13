@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrenadores - FitZone</title>
+    <link rel="stylesheet" href="css/entrenadores.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-dumbbell"></i>
+                <h1>FitZone</h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+                    <li><a href="planes.html" class="nav-link">Planes</a></li>
+                    <li><a href="entrenadores.html" class="nav-link active">Entrenadores</a></li>
+                    <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-trainers">
+        <div class="hero-background">
+            <!-- Espacio para imagen de fondo del equipo -->
+            <img src="images/trainers-hero.jpg" alt="Equipo de Entrenadores FitZone" class="hero-bg">
+        </div>
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Nuestros Entrenadores</h1>
+                    <p>Conoce a nuestro equipo de profesionales certificados, listos para ayudarte a alcanzar tus objetivos</p>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-text">Entrenadores Certificados</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-text">Especialidades</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-number">1000+</span>
+                            <span class="stat-text">Clientes Satisfechos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainer Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-controls">
+                <h3>Filtrar por Especialidad:</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="personal">Entrenamiento Personal</button>
+                    <button class="filter-btn" data-filter="group">Clases Grupales</button>
+                    <button class="filter-btn" data-filter="cardio">Cardio</button>
+                    <button class="filter-btn" data-filter="strength">Fuerza</button>
+                    <button class="filter-btn" data-filter="yoga">Yoga/Pilates</button>
+                    <button class="filter-btn" data-filter="nutrition">Nutrición</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Grid Section -->
+    <section class="trainers-section">
+        <div class="container">
+            <h2 class="section-title">Conoce a Nuestro Equipo</h2>
+            
+            <div class="trainers-grid">
+                <!-- Trainer 1 -->
+                <div class="trainer-card" data-specialty="personal strength">
+                    <div class="trainer-image">
+                        <!-- Espacio para foto del entrenador -->
+                        <img src="img/thombre1.jpg" alt="Alejandro Mendoza - Entrenador Personal">
+                        <div class="trainer-overlay">
+                            <div class="social-links">
+                                <a href="https://www.youtube.com/shorts/-Qya0A9_EzI"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.youtube.com/shorts/-Qya0A9_EzI"><i class="fab fa-facebook"></i></a>
+                                <a href="https://www.youtube.com/shorts/-Qya0A9_EzI"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Alejandro Mendoza</h3>
+                        <p class="trainer-title">Especialista en Entrenamiento de Fuerza</p>
+                        <div class="trainer-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">5.0 (127 reseñas)</span>
+                        </div>
+                        <div class="trainer-specialties">
+                            <span class="specialty-tag">Powerlifting</span>
+                            <span class="specialty-tag">Culturismo</span>
+                            <span class="specialty-tag">Fuerza</span>
+                        </div>
+                        <p class="trainer-description">Especialista certificado con 8 años de experiencia en entrenamiento de fuerza y desarrollo muscular.</p>
+                        <div class="trainer-stats">
+                            <div class="stat">
+                                <i class="fas fa-certificate"></i>
+                                <span>8 años experiencia</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>200+ clientes</span>
+                            </div>
+                        </div>
+                        <button class="trainer-btn" onclick="openTrainerModal('alejandro')">Ver Perfil Completo</button>
+                    </div>
+                </div>
+
+                <!-- Trainer 2 -->
+                <div class="trainer-card" data-specialty="group cardio">
+                    <div class="trainer-image">
+                        <!-- Espacio para foto del entrenador -->
+                        <img src="img/tmujer1.jpg" alt="Sofía Castillo - Instructora de Clases Grupales">
+                        <div class="trainer-overlay">
+                            <div class="social-links">
+                                <a href="https://www.youtube.com/shorts/lnlEV4k9D1Q"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.youtube.com/shorts/lnlEV4k9D1Q"><i class="fab fa-youtube"></i></a>
+                                <a href="https://www.youtube.com/shorts/lnlEV4k9D1Q"><i class="fab fa-tiktok"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Sofía Castillo</h3>
+                        <p class="trainer-title">Instructora de Clases Grupales</p>
+                        <div class="trainer-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">4.9 (89 reseñas)</span>
+                        </div>
+                        <div class="trainer-specialties">
+                            <span class="specialty-tag">Zumba</span>
+                            <span class="specialty-tag">HIIT</span>
+                            <span class="specialty-tag">Spinning</span>
+                        </div>
+                        <p class="trainer-description">Instructora energética especializada en clases grupales de alta intensidad y baile fitness.</p>
+                        <div class="trainer-stats">
+                            <div class="stat">
+                                <i class="fas fa-certificate"></i>
+                                <span>6 años experiencia</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>500+ estudiantes</span>
+                            </div>
+                        </div>
+                        <button class="trainer-btn" onclick="openTrainerModal('sofia')">Ver Perfil Completo</button>
+                    </div>
+                </div>
+
+                <!-- Trainer 3 -->
+                <div class="trainer-card" data-specialty="yoga personal">
+                    <div class="trainer-image">
+                        <!-- Espacio para foto del entrenador -->
+                        <img src="img/tmujer2.jpg" alt="Camila Vargas - Instructora de Yoga">
+                        <div class="trainer-overlay">
+                            <div class="social-links">
+                                <a href="https://www.youtube.com/shorts/viovtMdp31Y"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.youtube.com/shorts/viovtMdp31Y"><i class="fab fa-facebook"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Camila Vargas</h3>
+                        <p class="trainer-title">Instructora de Yoga y Pilates</p>
+                        <div class="trainer-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">4.8 (156 reseñas)</span>
+                        </div>
+                        <div class="trainer-specialties">
+                            <span class="specialty-tag">Hatha Yoga</span>
+                            <span class="specialty-tag">Pilates</span>
+                            <span class="specialty-tag">Meditación</span>
+                        </div>
+                        <p class="trainer-description">Instructora certificada en yoga con enfoque en flexibilidad, equilibrio y bienestar mental.</p>
+                        <div class="trainer-stats">
+                            <div class="stat">
+                                <i class="fas fa-certificate"></i>
+                                <span>5 años experiencia</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>300+ estudiantes</span>
+                            </div>
+                        </div>
+                        <button class="trainer-btn" onclick="openTrainerModal('camila')">Ver Perfil Completo</button>
+                    </div>
+                </div>
+
+                <!-- Trainer 4 -->
+                <div class="trainer-card" data-specialty="nutrition personal">
+                    <div class="trainer-image">
+                        <!-- Espacio para foto del entrenador -->
+                        <img src="img/thombre2.jpg" alt="Ricardo Luna - Nutricionista Deportivo">
+                        <div class="trainer-overlay">
+                            <div class="social-links">
+                                <a href="https://www.youtube.com/watch?v=Fcjq7v1D1qE"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://www.youtube.com/watch?v=Fcjq7v1D1qE"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Ricardo Luna</h3>
+                        <p class="trainer-title">Nutricionista Deportivo</p>
+                        <div class="trainer-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">4.9 (78 reseñas)</span>
+                        </div>
+                        <div class="trainer-specialties">
+                            <span class="specialty-tag">Nutrición Deportiva</span>
+                            <span class="specialty-tag">Pérdida de Peso</span>
+                            <span class="specialty-tag">Suplementación</span>
+                        </div>
+                        <p class="trainer-description">Nutricionista especializado en deportistas con planes personalizados para cada objetivo.</p>
+                        <div class="trainer-stats">
+                            <div class="stat">
+                                <i class="fas fa-certificate"></i>
+                                <span>7 años experiencia</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>250+ clientes</span>
+                            </div>
+                        </div>
+                        <button class="trainer-btn" onclick="openTrainerModal('ricardo')">Ver Perfil Completo</button>
+                    </div>
+                </div>
+
+                <!-- Trainer 5 -->
+                <div class="trainer-card" data-specialty="personal cardio">
+                    <div class="trainer-image">
+                        <!-- Espacio para foto del entrenador -->
+                        <img src="img/tmujer3.jpg" alt="Diana Flores - Entrenadora Personal">
+                        <div class="trainer-overlay">
+                            <div class="social-links">
+                                <a href="https://www.youtube.com/shorts/lzp3-IaFse4"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.youtube.com/shorts/lzp3-IaFse4"><i class="fab fa-facebook"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Diana Flores</h3>
+                        <p class="trainer-title">Entrenadora Personal Especializada</p>
+                        <div class="trainer-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">4.8 (92 reseñas)</span>
+                        </div>
+                        <div class="trainer-specialties">
+                            <span class="specialty-tag">Pérdida de Peso</span>
+                            <span class="specialty-tag">Cardio</span>
+                            <span class="specialty-tag">Funcional</span>
+                        </div>
+                        <p class="trainer-description">Especialista en transformaciones corporales y entrenamiento funcional para mujeres.</p>
+                        <div class="trainer-stats">
+                            <div class="stat">
+                                <i class="fas fa-certificate"></i>
+                                <span>4 años experiencia</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>180+ clientes</span>
+                            </div>
+                        </div>
+                        <button class="trainer-btn" onclick="openTrainerModal('diana')">Ver Perfil Completo</button>
+                    </div>
+                </div>
+
+                <!-- Trainer 6 -->
+                <div class="trainer-card" data-specialty="group strength">
+                    <div class="trainer-image">
+                        <!-- Espacio para foto del entrenador -->
+                        <img src="img/thombre3.jpg" alt="Miguel Torres - Instructor de CrossFit">
+                        <div class="trainer-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Miguel Torres</h3>
+                        <p class="trainer-title">Instructor de CrossFit</p>
+                        <div class="trainer-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">4.9 (134 reseñas)</span>
+                        </div>
+                        <div class="trainer-specialties">
+                            <span class="specialty-tag">CrossFit</span>
+                            <span class="specialty-tag">Funcional</span>
+                            <span class="specialty-tag">Resistencia</span>
+                        </div>
+                        <p class="trainer-description">Instructor certificado en CrossFit con experiencia en competencias nacionales.</p>
+                        <div class="trainer-stats">
+                            <div class="stat">
+                                <i class="fas fa-certificate"></i>
+                                <span>6 años experiencia</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>400+ atletas</span>
+                            </div>
+                        </div>
+                        <button class="trainer-btn" onclick="openTrainerModal('miguel')">Ver Perfil Completo</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Programs Section -->
+    <section class="programs-section">
+        <div class="container">
+            <h2 class="section-title">Programas de Entrenamiento</h2>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-image">
+                        <!-- Espacio para imagen del programa -->
+                        <img src="img/entre1.jpg" alt="Entrenamiento Personal">
+                    </div>
+                    <div class="program-content">
+                        <h3>Entrenamiento Personal</h3>
+                        <p>Sesiones individuales personalizadas para alcanzar tus objetivos específicos.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> Plan personalizado</li>
+                            <li><i class="fas fa-check"></i> Seguimiento constante</li>
+                            <li><i class="fas fa-check"></i> Horarios flexibles</li>
+                            <li><i class="fas fa-check"></i> Evaluación física</li>
+                        </ul>
+                        <div class="program-price">Desde S/. 80/sesión</div>
+                        <button class="program-btn">Más Información</button>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-image">
+                        <!-- Espacio para imagen del programa -->
+                        <img src="img/entre2.jpg" alt="Clases Grupales">
+                    </div>
+                    <div class="program-content">
+                        <h3>Clases Grupales</h3>
+                        <p>Entrenamientos divertidos en grupo con instructores especializados.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> Variedad de clases</li>
+                            <li><i class="fas fa-check"></i> Ambiente motivador</li>
+                            <li><i class="fas fa-check"></i> Todos los niveles</li>
+                            <li><i class="fas fa-check"></i> Horarios amplios</li>
+                        </ul>
+                        <div class="program-price">Incluido en membresía</div>
+                        <button class="program-btn">Ver Horarios</button>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-image">
+                        <!-- Espacio para imagen del programa -->
+                        <img src="img/entre3.jpg" alt="Asesoría Nutricional">
+                    </div>
+                    <div class="program-content">
+                        <h3>Asesoría Nutricional</h3>
+                        <p>Planes alimenticios personalizados para complementar tu entrenamiento.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> Plan nutricional</li>
+                            <li><i class="fas fa-check"></i> Seguimiento mensual</li>
+                            <li><i class="fas fa-check"></i> Recetas saludables</li>
+                            <li><i class="fas fa-check"></i> Análisis corporal</li>
+                        </ul>
+                        <div class="program-price">Desde S/. 150/mes</div>
+                        <button class="program-btn">Consultar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Testimonials Section -->
+    <section class="video-testimonials">
+        <div class="container">
+            <h2 class="section-title">Testimonios en Video</h2>
+            <div class="video-grid">
+                <div class="video-item">
+                    <div class="video-container">
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/-uY51GY5tT8"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+                    </div>
+                    <div class="video-info">
+                        <h4>Transformación de María</h4>
+                        <p>Conoce la increíble transformación de María después de 6 meses entrenando con Alejandro.</p>
+                        <span class="video-duration">2:45 min</span>
+                    </div>
+                </div>
+
+                <div class="video-item">
+                    <div class="video-container">
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/-uY51GY5tT8"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+                    </div>
+                    <div class="video-info">
+                        <h4>Éxito de Carlos</h4>
+                        <p>Carlos nos cuenta cómo logró sus objetivos con el programa de entrenamiento personalizado.</p>
+                        <span class="video-duration">3:12 min</span>
+                    </div>
+                </div>
+
+                <div class="video-item">
+                    <div class="video-container">
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/-uY51GY5tT8"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+                    </div>
+                    <div class="video-info">
+                        <h4>Clase de Yoga con Camila</h4>
+                        <p>Una muestra de nuestras relajantes clases de yoga dirigidas por Camila.</p>
+                        <span class="video-duration">1:58 min</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scheduling Section -->
+    <section class="scheduling-section">
+        <div class="container">
+            <div class="scheduling-content">
+                <div class="scheduling-info">
+                    <h2>Agenda tu Sesión</h2>
+                    <p>Reserva tu cita con cualquiera de nuestros entrenadores especializados.</p>
+                    
+                    <div class="booking-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Elige tu Entrenador</h4>
+                                <p>Selecciona el especialista que mejor se adapte a tus objetivos</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Selecciona Fecha y Hora</h4>
+                                <p>Encuentra el horario que mejor se ajuste a tu agenda</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Confirma tu Cita</h4>
+                                <p>Recibe confirmación inmediata y prepárate para entrenar</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="cta-btn" onclick="showBookingForm()">Agendar Ahora</button>
+                </div>
+                
+                <div class="scheduling-image">
+                    <!-- Espacio para imagen de agendamiento -->
+                    <img src="img/agenda.jpg" alt="Agenda tu sesión de entrenamiento">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainer Success Stories -->
+    <section class="success-stories">
+        <div class="container">
+            <h2 class="section-title">Historias de Éxito</h2>
+            
+            <div class="stories-gallery">
+                <div class="story-item">
+                    <div class="story-images">
+                        <div class="before-after">
+                            <!-- Espacio para foto antes -->
+                            <img src="img/gor1.jpg" alt="Ana - Antes" class="before-img">
+                            <div class="vs-badge">VS</div>
+                            <!-- Espacio para foto después -->
+                            <img src="img/flaca1.jpg" alt="Ana - Después" class="after-img">
+                        </div>
+                    </div>
+                    <div class="story-content">
+                        <h4>Ana Morales</h4>
+                        <p class="story-subtitle">Entrenada por Diana Flores</p>
+                        <div class="story-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">-15kg</span>
+                                <span class="stat-label">Peso perdido</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">4</span>
+                                <span class="stat-label">Meses</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">+35%</span>
+                                <span class="stat-label">Masa muscular</span>
+                            </div>
+                        </div>
+                        <p class="story-text">"Diana me ayudó a cambiar completamente mi estilo de vida. Los resultados hablan por sí solos."</p>
+                        <audio controls>
+                            <source src="audio/historia-ana.mp3" type="audio/mpeg">
+                            Tu navegador no soporta audio HTML5.
+                        </audio>
+                    </div>
+                </div>
+
+                <div class="story-item">
+                    <div class="story-images">
+                        <div class="before-after">
+                            <!-- Espacio para foto antes -->
+                            <img src="img/gor2.jpg" alt="Pedro - Antes" class="before-img">
+                            <div class="vs-badge">VS</div>
+                            <!-- Espacio para foto después -->
+                            <img src="img/flaco2.jpg" alt="Pedro - Después" class="after-img">
+                        </div>
+                    </div>
+                    <div class="story-content">
+                        <h4>Pedro Ramírez</h4>
+                        <p class="story-subtitle">Entrenado por Alejandro Mendoza</p>
+                        <div class="story-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">+20kg</span>
+                                <span class="stat-label">Fuerza ganada</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">6</span>
+                                <span class="stat-label">Meses</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">+8kg</span>
+                                <span class="stat-label">Músculo</span>
+                            </div>
+                        </div>
+                        <p class="story-text">"Alejandro me guió desde principiante hasta competir en powerlifting. Increíble profesional."</p>
+                        <audio controls>
+                            <source src="musica/test1.mp3" type="audio/mpeg">
+                            Tu navegador no soporta audio HTML5.
+                        </audio>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainer Modal -->
+    <div id="trainerModal" class="trainer-modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="close-btn" onclick="closeTrainerModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="booking-modal" style="display: none;">
+        <div class="booking-content">
+            <div class="booking-header">
+                <h3>Agendar Sesión</h3>
+                <button class="close-btn" onclick="closeBookingModal()">&times;</button>
+            </div>
+            <div class="booking-form">
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="trainerSelect">Seleccionar Entrenador:</label>
+                        <select id="trainerSelect" required>
+                            <option value="">Elige un entrenador</option>
+                            <option value="alejandro">Alejandro Mendoza - Fuerza</option>
+                            <option value="sofia">Sofía Castillo - Clases Grupales</option>
+                            <option value="camila">Camila Vargas - Yoga/Pilates</option>
+                            <option value="ricardo">Ricardo Luna - Nutrición</option>
+                            <option value="diana">Diana Flores - Personal</option>
+                            <option value="miguel">Miguel Torres - CrossFit</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookingDate">Fecha:</label>
+                            <input type="date" id="bookingDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingTime">Hora:</label>
+                            <select id="bookingTime" required>
+                                <option value="">Seleccionar hora</option>
+                                <option value="06:00">06:00 AM</option>
+                                <option value="07:00">07:00 AM</option>
+                                <option value="08:00">08:00 AM</option>
+                                <option value="09:00">09:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="17:00">05:00 PM</option>
+                                <option value="18:00">06:00 PM</option>
+                                <option value="19:00">07:00 PM</option>
+                                <option value="20:00">08:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingName">Nombre Completo:</label>
+                        <input type="text" id="bookingName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingPhone">Teléfono:</label>
+                        <input type="tel" id="bookingPhone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingNotes">Notas adicionales:</label>
+                        <textarea id="bookingNotes" rows="3" placeholder="Objetivos, experiencia previa, lesiones, etc."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="booking-submit">Confirmar Cita</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-dumbbell"></i> FitZone</h3>
+                    <p>Tu gimnasio de confianza para alcanzar tus metas fitness. Más que un gimnasio, somos tu familia fitness.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="planes.html">Planes</a></li>
+                        <li><a href="entrenadores.html">Entrenadores</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Av. Fitness 123, Lima, Perú</p>
+                        <p><i class="fas fa-phone"></i> +51 999 888 777</p>
+                        <p><i class="fas fa-envelope"></i> info@fitzone.com</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Horarios</h4>
+                    <div class="schedule">
+                        <p><strong>Lunes - Viernes:</strong> 5:00 AM - 11:00 PM</p>
+                        <p><strong>Sábados:</strong> 6:00 AM - 10:00 PM</p>
+                        <p><strong>Domingos:</strong> 7:00 AM - 9:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FitZone. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script/entrenadores.js"></script>
+</body>
+</html>

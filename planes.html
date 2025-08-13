@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planes y Precios - FitZone</title>
+    <link rel="stylesheet" href="css/planes.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-dumbbell"></i>
+                <h1>FitZone</h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+                    <li><a href="planes.html" class="nav-link active">Planes</a></li>
+                    <li><a href="entrenadores.html" class="nav-link">Entrenadores</a></li>
+                    <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-plans">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Planes y Precios</h1>
+                <p>Encuentra el plan perfecto que se adapte a tus necesidades y objetivos fitness</p>
+                <div class="plan-toggle">
+                    <span class="toggle-label">Mensual</span>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="yearlyToggle">
+                        <span class="slider"></span>
+                    </label>
+                    <span class="toggle-label">Anual <span class="discount">-20%</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section class="plans-section">
+        <div class="container">
+            <div class="plans-grid">
+                <!-- Plan Básico -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Plan Básico</h3>
+                        <div class="plan-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="plan-price">
+                        <span class="currency">S/.</span>
+                        <span class="amount monthly-price">89</span>
+                        <span class="amount yearly-price" style="display: none;">856</span>
+                        <span class="period monthly-period">/mes</span>
+                        <span class="period yearly-period" style="display: none;">/año</span>
+                    </div>
+                    <div class="plan-savings yearly-savings" style="display: none;">
+                        Ahorras S/. 212 al año
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Acceso a zona de pesas</li>
+                        <li><i class="fas fa-check"></i> Área cardiovascular</li>
+                        <li><i class="fas fa-check"></i> Casilleros incluidos</li>
+                        <li><i class="fas fa-check"></i> WiFi gratuito</li>
+                        <li><i class="fas fa-check"></i> Horario: 6am - 10pm</li>
+                        <li><i class="fas fa-times"></i> Clases grupales</li>
+                        <li><i class="fas fa-times"></i> Entrenador personal</li>
+                        <li><i class="fas fa-times"></i> Acceso 24/7</li>
+                    </ul>
+                    <button class="plan-btn">Elegir Plan</button>
+                </div>
+
+                <!-- Plan Standard -->
+                <div class="plan-card featured">
+                    <div class="featured-badge">Más Popular</div>
+                    <div class="plan-header">
+                        <h3>Plan Standard</h3>
+                        <div class="plan-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="plan-price">
+                        <span class="currency">S/.</span>
+                        <span class="amount monthly-price">149</span>
+                        <span class="amount yearly-price" style="display: none;">1,428</span>
+                        <span class="period monthly-period">/mes</span>
+                        <span class="period yearly-period" style="display: none;">/año</span>
+                    </div>
+                    <div class="plan-savings yearly-savings" style="display: none;">
+                        Ahorras S/. 360 al año
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Todo del Plan Básico</li>
+                        <li><i class="fas fa-check"></i> Clases grupales ilimitadas</li>
+                        <li><i class="fas fa-check"></i> Acceso a piscina</li>
+                        <li><i class="fas fa-check"></i> Sauna y vapor</li>
+                        <li><i class="fas fa-check"></i> 2 sesiones de entrenador personal</li>
+                        <li><i class="fas fa-check"></i> Evaluación física mensual</li>
+                        <li><i class="fas fa-check"></i> Horario: 5am - 11pm</li>
+                        <li><i class="fas fa-times"></i> Acceso 24/7</li>
+                    </ul>
+                    <button class="plan-btn">Elegir Plan</button>
+                </div>
+
+                <!-- Plan Premium -->
+                <div class="plan-card premium">
+                    <div class="premium-badge">Premium</div>
+                    <div class="plan-header">
+                        <h3>Plan Premium</h3>
+                        <div class="plan-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                    </div>
+                    <div class="plan-price">
+                        <span class="currency">S/.</span>
+                        <span class="amount monthly-price">249</span>
+                        <span class="amount yearly-price" style="display: none;">2,388</span>
+                        <span class="period monthly-period">/mes</span>
+                        <span class="period yearly-period" style="display: none;">/año</span>
+                    </div>
+                    <div class="plan-savings yearly-savings" style="display: none;">
+                        Ahorras S/. 600 al año
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Todo del Plan Standard</li>
+                        <li><i class="fas fa-check"></i> Acceso 24/7</li>
+                        <li><i class="fas fa-check"></i> Entrenador personal ilimitado</li>
+                        <li><i class="fas fa-check"></i> Plan nutricional personalizado</li>
+                        <li><i class="fas fa-check"></i> Masajes deportivos (2/mes)</li>
+                        <li><i class="fas fa-check"></i> Invitado gratis (2/mes)</li>
+                        <li><i class="fas fa-check"></i> Estacionamiento VIP</li>
+                        <li><i class="fas fa-check"></i> Toallas incluidas</li>
+                    </ul>
+                    <button class="plan-btn">Elegir Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="comparison-section">
+        <div class="container">
+            <h2 class="section-title">Compara Nuestros Planes</h2>
+            <div class="table-container">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Características</th>
+                            <th>Básico</th>
+                            <th>Standard</th>
+                            <th>Premium</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="feature-name">Zona de Pesas</td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Área Cardiovascular</td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Clases Grupales</td>
+                            <td><i class="fas fa-times cross"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Piscina</td>
+                            <td><i class="fas fa-times cross"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Sauna y Vapor</td>
+                            <td><i class="fas fa-times cross"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Entrenador Personal</td>
+                            <td><i class="fas fa-times cross"></i></td>
+                            <td>2 sesiones/mes</td>
+                            <td>Ilimitado</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Acceso 24/7</td>
+                            <td><i class="fas fa-times cross"></i></td>
+                            <td><i class="fas fa-times cross"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Plan Nutricional</td>
+                            <td><i class="fas fa-times cross"></i></td>
+                            <td><i class="fas fa-times cross"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Masajes Deportivos</td>
+                            <td><i class="fas fa-times cross"></i></td>
+                            <td><i class="fas fa-times cross"></i></td>
+                            <td>2 sesiones/mes</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Invitados Gratis</td>
+                            <td><i class="fas fa-times cross"></i></td>
+                            <td><i class="fas fa-times cross"></i></td>
+                            <td>2 invitados/mes</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="offers-section">
+        <div class="container">
+            <h2 class="section-title">Ofertas Especiales</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Descuento Estudiante</h3>
+                    <p>20% de descuento para estudiantes universitarios con credencial vigente</p>
+                    <div class="offer-code">Código: ESTUDIANTE20</div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Plan Familiar</h3>
+                    <p>Plan Standard para 2 personas por solo S/. 259/mes (ahorra S/. 39)</p>
+                    <div class="offer-code">Válido para parejas y familiares</div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Primer Mes Gratis</h3>
+                    <p>Únete ahora y obtén tu primer mes completamente gratis en cualquier plan</p>
+                    <div class="offer-code">Solo nuevos miembros</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Puedo cambiar de plan en cualquier momento?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí, puedes cambiar tu plan en cualquier momento. Los cambios se aplicarán a partir del siguiente periodo de facturación. Si cambias a un plan superior, solo pagas la diferencia prorrateada.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Hay permanencia mínima?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No hay permanencia mínima en nuestros planes mensuales. Para planes anuales, el compromiso es de 12 meses pero con beneficios de descuento significativo.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Qué incluye la evaluación física?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>La evaluación física incluye medición de composición corporal, pruebas de fuerza y resistencia, análisis postural y recomendaciones personalizadas de entrenamiento.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Puedo suspender temporalmente mi membresía?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí, ofrecemos la opción de suspender tu membresía por razones médicas o viajes prolongados. Contáctanos para conocer los términos y condiciones.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Los planes incluyen toallas?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Las toallas están incluidas únicamente en el Plan Premium. Para los demás planes, puedes traer las tuyas o alquilarlas por S/. 5 por uso.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cómo funciona el plan de invitados?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>El Plan Premium incluye 2 pases de invitado por mes. Cada invitado puede usar las instalaciones por un día completo acompañado del miembro titular.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>¿Listo para Comenzar tu Transformación?</h2>
+                <p>Únete a la familia FitZone hoy y comienza a vivir una vida más saludable</p>
+                <div class="cta-buttons">
+                    <a href="contacto.html" class="btn-primary">Contáctanos</a>
+                    <a href="#" class="btn-secondary" onclick="showPlanCalculator()">Calcular Ahorro</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plan Calculator Modal (Hidden by default) -->
+    <div id="planCalculator" class="calculator-modal" style="display: none;">
+        <div class="calculator-content">
+            <div class="calculator-header">
+                <h3>Calculadora de Ahorro</h3>
+                <button class="close-btn" onclick="hidePlanCalculator()">&times;</button>
+            </div>
+            <div class="calculator-body">
+                <div class="calc-input">
+                    <label>Selecciona tu plan:</label>
+                    <select id="calcPlan">
+                        <option value="89">Plan Básico - S/. 89/mes</option>
+                        <option value="149">Plan Standard - S/. 149/mes</option>
+                        <option value="249">Plan Premium - S/. 249/mes</option>
+                    </select>
+                </div>
+                <div class="calc-input">
+                    <label>Duración (meses):</label>
+                    <input type="range" id="calcMonths" min="1" max="24" value="12">
+                    <span id="monthsDisplay">12 meses</span>
+                </div>
+                <div class="calc-results">
+                    <div class="calc-result">
+                        <span>Pago mensual:</span>
+                        <span id="monthlyTotal">S/. 149</span>
+                    </div>
+                    <div class="calc-result">
+                        <span>Pago anual:</span>
+                        <span id="yearlyTotal">S/. 1,428</span>
+                    </div>
+                    <div class="calc-result highlight">
+                        <span>Tu ahorro:</span>
+                        <span id="savings">S/. 360</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio motivacional -->
+    <section class="motivation-audio">
+        <div class="container">
+            <div class="audio-section">
+                <h3>Escucha Testimonios de Nuestros Miembros</h3>
+                <audio controls>
+                    <source src="musica/tmujer1.mp3" type="audio/mp3">
+                    Tu navegador no soporta audio HTML5.
+                </audio>
+                <p>Testimonios reales de personas que alcanzaron sus objetivos con FitZone</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-dumbbell"></i> FitZone</h3>
+                    <p>Tu gimnasio de confianza para alcanzar tus metas fitness. Más que un gimnasio, somos tu familia fitness.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="planes.html">Planes</a></li>
+                        <li><a href="entrenadores.html">Entrenadores</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Av. Fitness 123, Lima, Perú</p>
+                        <p><i class="fas fa-phone"></i> +51 999 888 777</p>
+                        <p><i class="fas fa-envelope"></i> info@fitzone.com</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Horarios</h4>
+                    <div class="schedule">
+                        <p><strong>Lunes - Viernes:</strong> 5:00 AM - 11:00 PM</p>
+                        <p><strong>Sábados:</strong> 6:00 AM - 10:00 PM</p>
+                        <p><strong>Domingos:</strong> 7:00 AM - 9:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FitZone. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script/planes.js"></script>
+</body>
+</html>
